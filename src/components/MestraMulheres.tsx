@@ -52,8 +52,8 @@ export function MestraMulheres() {
             />
             <div className="mt-10 space-y-6 font-serif text-xl leading-relaxed text-areia/90 sm:text-2xl">
               <p>
-                Eu aprendi com as minhas mais velhas que terreiro é casa. Casa de quem tem fome, de quem tem dor, de quem precisa ser
-                lembrado de que tem valor. O Instituto Luz das Águas nasce dessa certeza: o que a gente vive dentro do templo — o
+                Terreiro é casa. Casa de quem tem fome, de quem tem dor, de quem precisa ser lembrado de que tem valor. Essa é a
+                lição que a ancestralidade nos confia, e o Instituto Luz das Águas nasce do compromisso de honrá-la: o que a gente vive dentro do templo — o
                 acolhimento, a partilha, o respeito à natureza — pode e deve transbordar para a rua, para o bairro, para a cidade.
               </p>
               <p>

@@ -23,7 +23,7 @@ const fios: Fio[] = [
       "Foram elas que enfrentaram a perseguição policial, o preconceito e as tentativas de silenciamento — e, mesmo assim, mantiveram as portas abertas. Guiam com sabedoria e firmeza, e sua liderança é também liderança política contra o racismo religioso.",
     ],
     reflexao:
-      "Eu não cheguei até aqui sozinha. Cada passo que eu dou é sobre o caminho aberto por mulheres que foram chamadas de feiticeiras, de atrasadas, e que nunca abaixaram a cabeça. Ser mestra é ter a coragem de continuar o que elas começaram.",
+      "Liderar um terreiro é assumir um compromisso que não começa nem termina em nós. É manter a casa de pé, defender o direito de existir e entregar às próximas gerações um caminho mais livre do que aquele que recebemos.",
   },
   {
     key: "benzedeiras",
@@ -35,7 +35,7 @@ const fios: Fio[] = [
       "O conhecimento das benzedeiras sobre ervas, chás e banhos é patrimônio cultural do povo brasileiro e uma das formas mais antigas de saúde comunitária. Valorizá-las é reconhecer que o cuidado também se faz com palavra, escuta e fé.",
     ],
     reflexao:
-      "Quem foi benzido por uma avó sabe: aquilo era amor em forma de reza. A benzedeira olha nos olhos, pergunta como você está de verdade. É esse cuidado que eu quero que o Instituto leve para a comunidade.",
+      "O cuidado é a forma mais antiga de liderança. Honrar o saber das benzedeiras é afirmar que a saúde da comunidade também se faz com escuta, com as ervas e com a palavra — e esse é o compromisso que o Instituto assume.",
   },
   {
     key: "parteiras",
@@ -47,7 +47,7 @@ const fios: Fio[] = [
       "Elas ensinam que nascer é um acontecimento coletivo e sagrado, e que toda mulher merece ser cuidada com respeito. Seu saber dialoga hoje com o parto humanizado e com a luta contra a violência obstétrica, que atinge sobretudo as mulheres negras.",
     ],
     reflexao:
-      "As parteiras me ensinam que toda vida chega pelas mãos de alguém. Que a gente nunca esqueça das mãos que nos receberam — e que a gente saiba receber, com o mesmo cuidado, cada pessoa que chega até nós.",
+      "Toda vida chega pelas mãos de alguém. Nosso compromisso é dar continuidade a essa tradição: receber cada pessoa que chega com dignidade, respeito e cuidado.",
   },
   {
     key: "avos",
@@ -59,7 +59,7 @@ const fios: Fio[] = [
       "Com elas aprendemos o respeito aos mais velhos e à terra, a paciência do tempo e a sabedoria de quem já viveu muito. Em uma sociedade que descarta os idosos, o terreiro faz o contrário: coloca a mais velha no centro.",
     ],
     reflexao:
-      "Minha avó dizia muito com pouca palavra. Hoje eu entendo que ela estava me entregando um arquivo inteiro de saberes. Honrar as avós é não deixar essa biblioteca se perder.",
+      "A oralidade é a nossa biblioteca. Guardar a palavra das mais velhas e transmiti-la com fidelidade é dever de quem lidera — porque um povo que preserva sua memória nunca perde o rumo.",
   },
   {
     key: "maes-tias",
@@ -71,7 +71,7 @@ const fios: Fio[] = [
       "Muitas vezes sustentam a casa sozinhas, trabalham dupla ou tripla jornada e ainda encontram força para cozinhar para dezenas em dia de festa ou de campanha solidária. Seu trabalho invisível é o que mantém o bairro de pé.",
     ],
     reflexao:
-      "Tem mulher que chega no terreiro cansada de carregar o mundo. Aqui, quero que ela também seja cuidada. Quem sustenta todo mundo merece, um dia, ser colo também.",
+      "Quem sustenta a comunidade também precisa ser sustentada. Um terreiro comprometido com a ancestralidade cuida de quem cuida e reconhece o trabalho que tantas vezes ninguém vê.",
   },
   {
     key: "rede",
@@ -83,7 +83,7 @@ const fios: Fio[] = [
       "Essa rede de mulheres não aparece nas estatísticas, mas é ela que garante que ninguém fique sem prato, sem abraço e sem notícia. É desse tecido que o Instituto Luz das Águas é feito.",
     ],
     reflexao:
-      "Ninguém atravessa a vida sozinha. Quando uma mulher estende a mão para outra, nasce um quilombo. O Instituto é isso: uma grande roda de mãos dadas.",
+      "A ancestralidade é coletiva. Quando uma mulher estende a mão para outra, um quilombo se refaz. O Instituto existe para fortalecer essa roda de mãos dadas.",
   },
 ];
 
