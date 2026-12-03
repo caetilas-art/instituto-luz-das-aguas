@@ -29,20 +29,20 @@ export const institutionalGallery: GalleryItem[] = [
   {
     src: institutoCapa,
     title: "Lançamento do Instituto",
-    caption: "Cultivando essências, transformando vidas — lançamento em 05/09, na Av. Dr. Sylvio de Campos, 631, Perus.",
-    alt: "Cartaz oficial de lançamento do Instituto Luz das Águas em tons de dourado e creme, com sol nascente, ramos de folhas, velas e oferendas de frutas, anunciando o evento de 5 de setembro às 16h em Perus, São Paulo.",
+    caption: "Cultivando essências, transformando vidas: lançamento em 5 de setembro, na Av. Dr. Sylvio de Campos, 631, em Perus.",
+    alt: "Cartaz oficial de lançamento do Instituto Luz das Águas em tons de dourado e creme, com sol nascente, ramos de folhas, velas e taças com frutas, anunciando o evento de 5 de setembro às 16h em Perus, São Paulo.",
   },
   {
     src: proposito,
     title: "Nosso Propósito",
     caption: "Promover a cultura a partir do espaço de terreiro, valorizando saberes ancestrais e o bem-estar integral.",
-    alt: "Arte institucional 'Nosso Propósito' do Instituto Luz das Águas: texto sobre promover cultura a partir do terreiro e valorizar saberes ancestrais, ao lado de uma árvore e mesa farta de frutas e flores amarelas.",
+    alt: "Arte institucional “Nosso Propósito” do Instituto Luz das Águas: texto sobre promover a cultura a partir do terreiro e valorizar os saberes ancestrais, ao lado de uma árvore e de uma mesa farta de frutas e flores amarelas.",
   },
   {
     src: pilares,
     title: "Nossas Frentes",
-    caption: "Bem-estar e autocuidado, arte e poesia, acolhimento psicológico.",
-    alt: "Arte 'Nossas Frentes' com os três pilares do Instituto Luz das Águas — Bem-estar e Autocuidado, Arte e Poesia e Acolhimento Psicológico — representados por ícones de flor de lótus, pena e coração.",
+    caption: "Bem-estar e autocuidado, arte e poesia e acolhimento psicológico.",
+    alt: "Arte “Nossas Frentes” com os três pilares do Instituto Luz das Águas — Bem-Estar e Autocuidado, Arte e Poesia, e Acolhimento Psicológico —, representados por ícones de flor de lótus, pena e coração.",
   },
   {
     src: atividades,
@@ -54,12 +54,12 @@ export const institutionalGallery: GalleryItem[] = [
     src: convite,
     title: "Participe, Contribua, Transforme",
     caption: "Três caminhos para fazer parte: participar, oferecer e apoiar.",
-    alt: "Convite do Instituto Luz das Águas com três colunas — Quero Participar, Quero Oferecer e Quero Apoiar — listando voluntariado, oficinas, atendimento profissional, doações e parcerias, com o contato de WhatsApp.",
+    alt: "Convite do Instituto Luz das Águas com três colunas — Quero Participar, Quero Oferecer e Quero Apoiar —, listando voluntariado, oficinas, atendimento profissional, doações e parcerias, com o contato de WhatsApp.",
   },
   {
     src: institutoJuntos,
     title: "Juntos Somos Mais Fortes",
     caption: "Axé que acolhe, cultura que liberta, cuidado que transforma.",
-    alt: "Arte 'Juntos Somos Mais Fortes' do Instituto Luz das Águas convidando a doar tempo, talento ou apoio, com a frase 'Axé que acolhe, cultura que liberta, cuidado que transforma' e vasos dourados com velas.",
+    alt: "Arte “Juntos Somos Mais Fortes” do Instituto Luz das Águas, que convida a doar tempo, talento ou apoio, com a frase “Axé que acolhe, cultura que liberta, cuidado que transforma” e vasos dourados com velas.",
   },
 ];

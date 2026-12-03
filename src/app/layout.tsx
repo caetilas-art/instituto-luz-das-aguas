@@ -18,9 +18,9 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const title = "Instituto Luz das Águas | Cultura de terreiro, cuidado e resistência em Perus (SP)";
+const title = "Instituto Luz das Águas | Cultura de terreiro em Perus (SP)";
 const description =
-  "O Instituto Luz das Águas nasce do Templo Luz das Águas, em Perus (SP), sob a liderança da Mestra Bruna: acolhimento, cultura afro-indígena, protagonismo feminino no terreiro, combate ao racismo religioso e defesa dos direitos dos povos de terreiro.";
+  "Liderado pela Mestra Bruna em Perus (SP), o Instituto Luz das Águas une cultura de terreiro, acolhimento e combate ao racismo religioso.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -67,10 +67,10 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/images/instituto-luz-das-aguas.jpg",
-        width: 1254,
-        height: 1254,
-        alt: "Instituto Luz das Águas — Cultivando essências, transformando vidas.",
+        url: "/images/og-instituto-luz-das-aguas.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Logo do Instituto Luz das Águas com o lema “Cultivando essências, transformando vidas”.",
       },
     ],
   },
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/images/instituto-luz-das-aguas.jpg"],
+    images: ["/images/og-instituto-luz-das-aguas.jpg"],
   },
   robots: {
     index: true,
@@ -101,18 +101,16 @@ const jsonLd = {
       "@type": ["NGO", "Organization"],
       "@id": `${SITE_URL}/#organizacao`,
       name: SITE.name,
-      alternateName: "Luz que vem das Águas",
       url: SITE_URL,
-      logo: `${SITE_URL}/images/instituto-luz-das-aguas.jpg`,
+      logo: `${SITE_URL}/images/logo-instituto-luz-das-aguas.jpg`,
       image: [
-        `${SITE_URL}/images/instituto-luz-das-aguas.jpg`,
+        `${SITE_URL}/images/og-instituto-luz-das-aguas.jpg`,
         `${SITE_URL}/images/foto-01.jpg`,
         `${SITE_URL}/images/foto-02.jpg`,
       ],
       description: SITE.shortDescription,
       slogan: "Axé que acolhe, cultura que liberta, cuidado que transforma.",
       taxID: SITE.cnpj,
-      nonprofitStatus: "Nonprofit",
       founder: {
         "@type": "Person",
         name: "Mestra Bruna",
@@ -120,8 +118,8 @@ const jsonLd = {
       },
       address: {
         "@type": "PostalAddress",
-        streetAddress: SITE.address.street,
-        addressLocality: `${SITE.address.district}, ${SITE.address.city}`,
+        streetAddress: `${SITE.address.street} - ${SITE.address.district}`,
+        addressLocality: SITE.address.city,
         addressRegion: SITE.address.state,
         addressCountry: SITE.address.country,
       },
@@ -144,7 +142,7 @@ const jsonLd = {
         "@type": "ContactPoint",
         telephone: "+55-11-99699-5357",
         contactType: "community support",
-        availableLanguage: ["Portuguese"],
+        availableLanguage: ["pt-BR"],
       },
       sameAs: [SITE.instagramUrl],
     },
@@ -155,6 +153,22 @@ const jsonLd = {
       name: SITE.name,
       inLanguage: "pt-BR",
       publisher: { "@id": `${SITE_URL}/#organizacao` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/#pagina`,
+      url: SITE_URL,
+      name: title,
+      description,
+      inLanguage: "pt-BR",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organizacao` },
+      primaryImageOfPage: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/images/og-instituto-luz-das-aguas.jpg`,
+        width: 1200,
+        height: 630,
+      },
     },
   ],
 };

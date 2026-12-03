@@ -69,7 +69,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href="#colabore"
-            className="hidden rounded-full border border-ouro/60 px-5 py-2 text-sm font-semibold text-terra transition-colors hover:border-ouro hover:bg-ouro hover:text-creme sm:inline-flex"
+            className="hidden rounded-full border border-ouro/60 px-5 py-2 text-sm font-semibold text-terra transition-colors hover:border-ouro-escuro hover:bg-ouro-escuro hover:text-creme sm:inline-flex"
           >
             Fazer Parte
           </a>

@@ -130,7 +130,7 @@ export function Frentes() {
               <div className="overflow-hidden rounded-[2rem] rounded-bl-[6rem] shadow-xl shadow-terra/15">
                 <Image
                   src={images.foto02}
-                  alt="Grupo da comunidade do Templo Luz das Águas, com vestes brancas, tecidos estampados africanos e turbantes, abraçado e comemorando em vivência cultural do Instituto Luz das Águas em Perus."
+                  alt="Grupo da comunidade do Templo Luz das Águas, com vestes brancas, tecidos de estampas africanas e turbantes, abraçado e comemorando durante vivência cultural do Instituto Luz das Águas em Perus, São Paulo."
                   placeholder="blur"
                   sizes="(min-width: 1024px) 24vw, 46vw"
                   className="aspect-[3/4] h-auto w-full object-cover"
@@ -148,7 +148,7 @@ export function Frentes() {
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ouro-escuro">Memória visual</p>
               <h3 className="mt-3 font-serif text-4xl font-semibold text-terra">Registros e Cartazes Institucionais</h3>
             </div>
-            <p className="max-w-sm text-terra-media">Toque em uma imagem para ampliar e navegar pelos materiais oficiais.</p>
+            <p className="max-w-sm text-terra-media">Clique ou toque em uma imagem para ampliá-la e navegar pelos materiais oficiais.</p>
           </div>
           <div className="mt-8">
             <Gallery items={institutionalGallery} />

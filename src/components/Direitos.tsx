@@ -17,15 +17,15 @@ const abas: Aba[] = [
     itens: [
       {
         title: "Liberdade de crença e proteção dos locais de culto",
-        ref: "Constituição Federal de 1988, Art. 5º, VI",
+        ref: "Constituição Federal de 1988, art. 5º, VI",
         body: [
           "“É inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias.”",
-          "Na prática: o terreiro é um local de culto protegido pela Constituição, com a mesma dignidade de uma igreja, mesquita ou sinagoga. O Art. 5º, VIII, garante ainda que ninguém será privado de direitos por motivo de crença religiosa.",
+          "Na prática: o terreiro é um local de culto protegido pela Constituição, com a mesma dignidade de uma igreja, mesquita ou sinagoga. O art. 5º, VIII, garante, ainda, que ninguém será privado de direitos por motivo de crença religiosa.",
         ],
       },
       {
         title: "O Estado é laico",
-        ref: "Constituição Federal de 1988, Art. 19, I",
+        ref: "Constituição Federal de 1988, art. 19, I",
         body: [
           "O poder público não pode favorecer nem embaraçar o funcionamento de nenhuma religião. Isso significa que agentes públicos — de escolas a forças de segurança — devem tratar todas as tradições com igualdade e respeito.",
         ],
@@ -34,7 +34,7 @@ const abas: Aba[] = [
         title: "Lei nº 14.532/2023: injúria racial é crime de racismo",
         ref: "Altera a Lei nº 7.716/1989 e o Código Penal",
         body: [
-          "A lei equiparou a injúria racial ao crime de racismo, que pela Constituição (Art. 5º, XLII) é inafiançável e imprescritível, sujeito a pena de reclusão.",
+          "A lei equiparou a injúria racial ao crime de racismo, que, pela Constituição (art. 5º, XLII), é inafiançável e imprescritível, sujeito à pena de reclusão.",
           "Ela também passou a punir, com as mesmas penas, quem obstar, impedir ou empregar violência contra quaisquer manifestações ou práticas religiosas, e determinou que o juiz considere discriminatória qualquer atitude que cause constrangimento, humilhação ou exposição indevida a grupos minoritários.",
         ],
       },
@@ -43,7 +43,7 @@ const abas: Aba[] = [
         ref: "Crimes de preconceito e ultraje a culto",
         body: [
           "A Lei Caó define como crime praticar, induzir ou incitar a discriminação ou o preconceito de raça, cor, etnia, religião ou procedência nacional.",
-          "O Código Penal (Art. 208) também prevê como crime escarnecer de alguém publicamente por motivo de crença, impedir ou perturbar cerimônia ou prática de culto religioso, e vilipendiar publicamente ato ou objeto de culto.",
+          "O Código Penal (art. 208) também prevê como crime escarnecer de alguém publicamente por motivo de crença, impedir ou perturbar cerimônia ou prática de culto religioso, e vilipendiar publicamente ato ou objeto de culto.",
         ],
       },
     ],
@@ -57,7 +57,7 @@ const abas: Aba[] = [
     itens: [
       {
         title: "Estatuto da Igualdade Racial",
-        ref: "Lei nº 12.288/2010, Arts. 23 a 26",
+        ref: "Lei nº 12.288/2010, arts. 23 a 26",
         body: [
           "Reconhece o direito à liberdade de consciência e de crença das religiões de matriz africana, o livre exercício dos cultos, a proteção de seus espaços e a assistência religiosa em hospitais e outras instituições — e determina que o poder público combata a intolerância religiosa.",
         ],
@@ -66,21 +66,21 @@ const abas: Aba[] = [
         title: "Povos e comunidades tradicionais",
         ref: "Decreto nº 6.040/2007",
         body: [
-          "Institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais, que inclui os povos de terreiro e garante o reconhecimento de seus territórios, identidades, formas de organização e saberes.",
+          "Institui a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais, que abrange os povos de terreiro e garante o reconhecimento de seus territórios, identidades, formas de organização e saberes.",
         ],
       },
       {
         title: "Terreiros como patrimônio cultural",
         ref: "Tombamentos e registros pelo IPHAN e órgãos estaduais e municipais",
         body: [
-          "Desde o tombamento do Terreiro da Casa Branca, em Salvador, em 1984, diversos terreiros passaram a ser reconhecidos como patrimônio cultural brasileiro. É o reconhecimento oficial de que essas casas guardam parte essencial da memória do país.",
+          "Desde o tombamento do Terreiro da Casa Branca do Engenho Velho, em Salvador, em 1984, diversos terreiros passaram a ser reconhecidos como patrimônio cultural brasileiro. É o reconhecimento oficial de que essas casas guardam parte essencial da memória do país.",
         ],
       },
       {
         title: "Datas de memória e luta",
         ref: "Lei nº 11.635/2007 e Lei nº 14.519/2023",
         body: [
-          "21 de janeiro é o Dia Nacional de Combate à Intolerância Religiosa, em memória de Mãe Gilda de Ogum, vítima de ataques por sua fé. 21 de março é o Dia Nacional das Tradições das Raízes de Matrizes Africanas e Nações do Candomblé.",
+          "O dia 21 de janeiro é o Dia Nacional de Combate à Intolerância Religiosa, em memória de Mãe Gilda de Ogum, vítima de ataques por sua fé. O dia 21 de março é o Dia Nacional das Tradições das Raízes de Matrizes Africanas e Nações do Candomblé.",
         ],
       },
     ],
@@ -188,7 +188,7 @@ export function Direitos() {
                 onClick={() => select(i)}
                 className={`flex items-center gap-3 rounded-2xl border p-4 text-left transition-all duration-300 ${
                   selected
-                    ? "border-ouro bg-ouro text-creme shadow-lg shadow-ouro/25"
+                    ? "border-ouro-escuro bg-ouro-escuro text-creme shadow-lg shadow-ouro/25"
                     : "border-areia-escura bg-creme text-terra hover:border-ouro/50"
                 }`}
               >

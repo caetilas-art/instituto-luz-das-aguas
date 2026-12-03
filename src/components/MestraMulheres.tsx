@@ -53,11 +53,12 @@ export function MestraMulheres() {
             <div className="mt-10 space-y-6 font-serif text-xl leading-relaxed text-areia/90 sm:text-2xl">
               <p>
                 Terreiro é casa. Casa de quem tem fome, de quem tem dor, de quem precisa ser lembrado de que tem valor. Essa é a
-                lição que a ancestralidade nos confia, e o Instituto Luz das Águas nasce do compromisso de honrá-la: o que a gente vive dentro do templo — o
-                acolhimento, a partilha, o respeito à natureza — pode e deve transbordar para a rua, para o bairro, para a cidade.
+                lição que a ancestralidade nos confia, e o Instituto Luz das Águas nasce do compromisso de honrá-la: o que vivemos
+                dentro do templo — o acolhimento, a partilha, o respeito à natureza — pode e deve transbordar para a rua, para o
+                bairro, para a cidade.
               </p>
               <p>
-                Por muito tempo nos ensinaram a esconder nossa fé. Por muito tempo fomos chamados de atraso, de perigo, de coisa
+                Por muito tempo, nos ensinaram a esconder nossa fé. Por muito tempo, fomos chamados de atraso, de perigo, de coisa
                 ruim. Hoje eu digo, com a serenidade de quem conhece a própria raiz:{" "}
                 <em className="text-ouro-claro">não vamos mais nos esconder.</em> Vamos ocupar a cultura, a educação e a política
                 com a sabedoria que herdamos — e vamos fazer isso de mãos dadas.
@@ -81,7 +82,7 @@ export function MestraMulheres() {
               <div className="relative overflow-hidden rounded-[2.5rem] border-4 border-creme shadow-2xl shadow-terra/20 ring-1 ring-ouro/30">
                 <Image
                   src={images.fotoProvaLancamento}
-                  alt="Mestra Bruna, de turbante vermelho, ao lado de uma mais velha vestida de branco com turbante roxo, as duas segurando juntas um certificado no lançamento do Instituto Luz das Águas — símbolo da união e da força das mulheres de terreiro."
+                  alt="Arte oficial de lançamento do Instituto Luz das Águas com foto da Mestra Bruna, de turbante vermelho, ao lado de uma mulher mais velha vestida de branco e com turbante roxo; as duas seguram juntas um certificado, símbolo da união e da força das mulheres de terreiro."
                   placeholder="blur"
                   sizes="(min-width: 1024px) 34vw, 90vw"
                   className="h-auto w-full"

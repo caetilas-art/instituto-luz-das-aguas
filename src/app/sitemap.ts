@@ -8,7 +8,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
-      images: [`${SITE_URL}/images/instituto-luz-das-aguas.jpg`, `${SITE_URL}/images/foto-01.jpg`, `${SITE_URL}/images/foto-02.jpg`],
+      images: [
+        `${SITE_URL}/images/og-instituto-luz-das-aguas.jpg`,
+        `${SITE_URL}/images/logo-instituto-luz-das-aguas.jpg`,
+        `${SITE_URL}/images/foto-bruna.jpg`,
+        `${SITE_URL}/images/foto-01.jpg`,
+        `${SITE_URL}/images/foto-02.jpg`,
+      ],
     },
   ];
 }

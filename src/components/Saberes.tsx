@@ -50,7 +50,7 @@ const saberes: Saber[] = [
     icon: Flame,
     title: "Quimbanda: autonomia, força vital e desmistificação",
     paragraphs: [
-      "Poucas tradições foram tão perseguidas e caricaturadas quanto a Quimbanda. Muito do que se fala sobre ela vem de um olhar colonial e racista, que transformou em ‘mal’ tudo aquilo que não cabia na moral imposta pelos colonizadores — especialmente o que vinha de corpos negros, populares e femininos.",
+      "Poucas tradições foram tão perseguidas e caricaturadas quanto a Quimbanda. Muito do que se fala sobre ela vem de um olhar colonial e racista, que transformou em “mal” tudo aquilo que não cabia na moral imposta pelos colonizadores — especialmente o que vinha de corpos negros, populares e femininos.",
       "Compreendida em sua dimensão cultural e filosófica, a Quimbanda fala de autonomia, de força vital, de enfrentar a vida com coragem e de assumir a responsabilidade pelo próprio caminho. É também uma tradição que acolhe quem foi empurrado para as margens e que valoriza a liberdade, inclusive a liberdade das mulheres sobre seus corpos e suas escolhas.",
     ],
     mito: "“Quimbanda é sinônimo de maldade e de culto ao mal.”",
@@ -119,9 +119,8 @@ export function Saberes() {
           <div
             role="tablist"
             aria-label="Saberes ancestrais"
-            aria-orientation="vertical"
             onKeyDown={onKeyDown}
-            className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0 lg:pb-0"
+            className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:flex lg:flex-col"
           >
             {saberes.map((item, i) => {
               const selected = i === active;
@@ -139,7 +138,7 @@ export function Saberes() {
                   aria-controls={`${baseId}-panel`}
                   tabIndex={selected ? 0 : -1}
                   onClick={() => setActive(i)}
-                  className={`flex shrink-0 snap-start items-center gap-3 rounded-2xl border px-5 py-4 text-left transition-all duration-300 lg:w-full ${
+                  className={`flex flex-col items-start gap-3 rounded-2xl border p-4 text-left transition-all duration-300 lg:w-full lg:flex-row lg:items-center lg:px-5 ${
                     selected
                       ? "border-ouro bg-terra text-creme shadow-lg shadow-terra/20"
                       : "border-areia-escura bg-creme text-terra hover:border-ouro/50"
@@ -147,12 +146,12 @@ export function Saberes() {
                 >
                   <span
                     className={`inline-flex size-10 items-center justify-center rounded-xl ${
-                      selected ? "bg-ouro text-creme" : "bg-areia text-ouro-escuro"
+                      selected ? "bg-ouro-escuro text-creme" : "bg-areia text-ouro-escuro"
                     }`}
                   >
                     <TabIcon size={20} aria-hidden="true" />
                   </span>
-                  <span className="font-serif text-xl font-semibold whitespace-nowrap lg:whitespace-normal">{item.label}</span>
+                  <span className="font-serif text-lg font-semibold leading-tight sm:text-xl">{item.label}</span>
                 </button>
               );
             })}
