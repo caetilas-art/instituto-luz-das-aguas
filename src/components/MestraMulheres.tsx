@@ -1,31 +1,9 @@
 import Image from "next/image";
-import { HandHeart, Sprout, MessageCircle, Flame, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import { images } from "@/lib/images";
 import { SectionHeading } from "./SectionHeading";
 import { Ramo, SolDasAguas } from "./icons";
-
-const linhagem = [
-  {
-    icon: MessageCircle,
-    title: "A memória que se fala",
-    text: "Antes dos livros, foram as vozes das mais velhas que guardaram nossa história. Cada cantiga, cada receita e cada conselho é arquivo vivo de um povo.",
-  },
-  {
-    icon: HandHeart,
-    title: "O cuidado que sustenta",
-    text: "É das mãos das mulheres que nasce a cozinha coletiva, o colo para quem chega ferido, a rede que garante que ninguém fique sem prato nem sem abraço.",
-  },
-  {
-    icon: Flame,
-    title: "A resistência de todo dia",
-    text: "Manter a porta do terreiro aberta, mesmo diante do preconceito, é um ato político. Foram as mulheres que, geração após geração, não deixaram essa chama apagar.",
-  },
-  {
-    icon: Sprout,
-    title: "A semente para o futuro",
-    text: "Cuidar das crianças e das mais novas é garantir que a ancestralidade continue florescendo — com dignidade, liberdade e orgulho de quem somos.",
-  },
-];
+import { FiosDaMemoria } from "./FiosDaMemoria";
 
 export function MestraMulheres() {
   return (
@@ -125,28 +103,23 @@ export function MestraMulheres() {
                 </>
               }
               intro={
-                <p>
-                  Mães, avós, tias, irmãs, amigas e vizinhas. Nas tradições de matriz africana e afro-indígena, são as mulheres que
-                  seguram a casa de pé — e, muitas vezes, o bairro inteiro. Elas transmitem a memória pela oralidade, cozinham para
-                  dezenas, acolhem quem chega e resistem, todos os dias, ao racismo e ao machismo que tentam silenciá-las.
-                </p>
+                <div className="space-y-4">
+                  <p>
+                    Mães, avós, tias, irmãs, amigas e vizinhas — e também as{" "}
+                    <strong className="font-semibold text-terra">Ialorixás, as benzedeiras e as parteiras</strong>. Nas tradições
+                    de matriz africana e afro-indígena, são as mulheres que seguram a casa de pé e, muitas vezes, o bairro inteiro.
+                  </p>
+                  <p>
+                    Foram elas as primeiras guardiãs da saúde comunitária e da espiritualidade: receberam a vida que chegava,
+                    curaram com as ervas e com a palavra, transmitiram a memória pela oralidade e mantiveram os terreiros abertos
+                    quando a lei e a polícia os perseguiam. Sua resistência cotidiana é, desde sempre, resistência política contra o
+                    racismo religioso e contra o machismo que tenta silenciá-las.
+                  </p>
+                </div>
               }
             />
 
-            <ul className="mt-10 grid gap-5 sm:grid-cols-2">
-              {linhagem.map(({ icon: Icon, title, text }) => (
-                <li
-                  key={title}
-                  className="group rounded-3xl border border-areia-escura bg-creme/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-ouro/40 hover:shadow-xl hover:shadow-ouro/10"
-                >
-                  <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-areia text-ouro-escuro transition-colors group-hover:bg-ouro group-hover:text-creme">
-                    <Icon size={22} aria-hidden="true" />
-                  </span>
-                  <h3 className="mt-4 font-serif text-2xl font-semibold text-terra">{title}</h3>
-                  <p className="mt-2 leading-relaxed text-terra-media">{text}</p>
-                </li>
-              ))}
-            </ul>
+            <FiosDaMemoria />
 
             <div className="mt-10 flex gap-5 rounded-3xl bg-folha p-7 text-creme sm:p-8">
               <SolDasAguas size={44} className="shrink-0 text-ouro-claro" />
