@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-creme: #faf6f0;
+  --color-areia: #f3ece1;
+  --color-areia-escura: #e8dcc8;
+  --color-ouro: #b8860b;
+  --color-ouro-claro: #c59b27;
+  --color-ouro-escuro: #8a6508;
+  --color-terra: #3e2723;
+  --color-terra-media: #5d4037;
+  --color-folha: #4a5d4e;
+  --color-folha-clara: #dfe5dc;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --animate-float: float 9s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-10px) rotate(1.5deg);
+    }
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-creme);
+    color: var(--color-terra);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-ouro-claro);
+    color: var(--color-creme);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ouro);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Textura de papel suave, como nos cartazes do Instituto */
+  .bg-papel {
+    background-color: var(--color-creme);
+    background-image:
+      radial-gradient(circle at 12% 18%, rgb(197 155 39 / 0.09), transparent 42%),
+      radial-gradient(circle at 88% 70%, rgb(74 93 78 / 0.07), transparent 45%);
+  }
+
+  .moldura-organica {
+    border-radius: 58% 42% 46% 54% / 44% 52% 48% 56%;
+  }
+
+  .moldura-organica-alt {
+    border-radius: 44% 56% 60% 40% / 56% 40% 60% 44%;
+  }
+
+  .texto-ouro {
+    background: linear-gradient(100deg, #8a6508 0%, #c59b27 45%, #b8860b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
