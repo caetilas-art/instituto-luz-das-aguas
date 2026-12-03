@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, Quote } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { images } from "@/lib/images";
 import { Ramo, SolDasAguas } from "./icons";
 
@@ -45,27 +45,26 @@ export function Hero() {
           </div>
         </div>
 
-        <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
-          <div aria-hidden="true" className="moldura-organica-alt absolute -inset-4 bg-gradient-to-br from-ouro-claro/35 via-areia to-folha/20" />
-          <div aria-hidden="true" className="moldura-organica absolute -inset-1 border border-ouro/50" />
-          <div className="moldura-organica relative aspect-[4/5] overflow-hidden shadow-2xl shadow-terra/20">
+        <figure className="relative mx-auto w-full max-w-lg lg:max-w-none">
+          <div className="relative">
+          <div aria-hidden="true" className="moldura-organica-alt absolute -inset-6 bg-gradient-to-br from-ouro-claro/30 via-areia to-folha/15 blur-[2px]" />
+          <div aria-hidden="true" className="moldura-organica absolute -inset-2 border border-ouro/45" />
+          <div className="relative overflow-hidden rounded-[2.75rem] border-4 border-creme shadow-2xl shadow-ouro/25 ring-1 ring-ouro/35">
             <Image
-              src={images.fotoBruna}
-              alt="Mestra Bruna, liderança do Templo e do Instituto Luz das Águas, com turbante vermelho, brincos dourados e fios de contas, fotografada de perfil durante uma vivência comunitária em Perus, São Paulo."
+              src={images.logo}
+              alt="Logo oficial do Instituto Luz das Águas: sol dourado nascendo sobre ondas, com o nome Instituto Luz das Águas em letras douradas e o lema Cultivando essências, transformando vidas."
               placeholder="blur"
               priority
-              sizes="(min-width: 1024px) 40vw, 90vw"
-              className="h-full w-full object-cover object-[60%_center]"
+              sizes="(min-width: 1024px) 44vw, 92vw"
+              className="h-auto w-full"
             />
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-[2.5rem] shadow-[inset_0_0_60px_rgb(250_246_240/0.55)]" />
           </div>
-
-          <figcaption className="relative -mt-16 ml-auto mr-2 max-w-sm rounded-3xl border border-ouro/25 bg-creme/95 p-6 shadow-xl shadow-terra/10 backdrop-blur sm:-mr-6 lg:-ml-16 lg:mr-auto">
-            <Quote size={26} className="text-ouro" aria-hidden="true" />
-            <blockquote className="mt-2 font-serif text-xl italic leading-snug text-terra">
-              Seja bem-vinda, seja bem-vindo. Aqui ninguém chega sozinho: chegamos com nossas mais velhas, com a terra e com as águas
-              que nos trouxeram até agora.
-            </blockquote>
-            <p className="mt-4 text-sm font-semibold tracking-wide text-ouro-escuro">— Mestra Bruna</p>
+          </div>
+          <figcaption className="mt-10 flex items-center justify-center gap-3 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-ouro-escuro sm:text-xs sm:tracking-[0.24em]">
+            <span aria-hidden="true" className="h-px w-8 bg-ouro/60" />
+            Do terreiro para a comunidade
+            <span aria-hidden="true" className="h-px w-8 bg-ouro/60" />
           </figcaption>
         </figure>
       </div>

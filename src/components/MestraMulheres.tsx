@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { HandHeart, Sprout, MessageCircle, Flame } from "lucide-react";
+import { HandHeart, Sprout, MessageCircle, Flame, Quote } from "lucide-react";
 import { images } from "@/lib/images";
 import { SectionHeading } from "./SectionHeading";
 import { Ramo, SolDasAguas } from "./icons";
@@ -40,30 +40,56 @@ export function MestraMulheres() {
               "radial-gradient(circle at 15% 20%, rgb(197 155 39 / 0.22), transparent 40%), radial-gradient(circle at 85% 90%, rgb(74 93 78 / 0.35), transparent 45%)",
           }}
         />
-        <Ramo className="pointer-events-none absolute -right-4 top-6 h-80 text-ouro-claro/15" />
-        <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            id="mestra-titulo"
-            tone="dark"
-            eyebrow="Manifesto da Mestra Bruna"
-            title={<>Do terreiro para a comunidade. Da ancestralidade para o futuro.</>}
-          />
-          <div className="mt-10 space-y-6 font-serif text-xl leading-relaxed text-areia/90 sm:text-2xl">
-            <p>
-              Eu aprendi com as minhas mais velhas que terreiro é casa. Casa de quem tem fome, de quem tem dor, de quem precisa ser
-              lembrado de que tem valor. O Instituto Luz das Águas nasce dessa certeza: o que a gente vive dentro do templo — o
-              acolhimento, a partilha, o respeito à natureza — pode e deve transbordar para a rua, para o bairro, para a cidade.
-            </p>
-            <p>
-              Por muito tempo nos ensinaram a esconder nossa fé. Por muito tempo fomos chamados de atraso, de perigo, de coisa ruim.
-              Hoje eu digo, com a serenidade de quem conhece a própria raiz: <em className="text-ouro-claro">não vamos mais nos esconder.</em>{" "}
-              Vamos ocupar a cultura, a educação e a política com a sabedoria que herdamos — e vamos fazer isso de mãos dadas.
+        <Ramo className="pointer-events-none absolute -right-4 top-6 hidden h-80 text-ouro-claro/15 lg:block" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20 lg:px-8">
+          <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
+            <div aria-hidden="true" className="moldura-organica-alt absolute -inset-5 bg-gradient-to-br from-ouro-claro/40 via-ouro/10 to-folha/40" />
+            <div aria-hidden="true" className="moldura-organica absolute -inset-1.5 border border-ouro-claro/60" />
+            <div className="moldura-organica relative aspect-[4/5] overflow-hidden shadow-2xl shadow-black/40">
+              <Image
+                src={images.fotoBruna}
+                alt="Mestra Bruna, liderança do Templo e do Instituto Luz das Águas, com turbante vermelho, brincos dourados e fios de contas, fotografada de perfil durante uma vivência comunitária em Perus, São Paulo."
+                placeholder="blur"
+                sizes="(min-width: 1024px) 36vw, 90vw"
+                className="h-full w-full object-cover object-[60%_center]"
+              />
+            </div>
+            <figcaption className="relative -mt-14 ml-auto mr-2 max-w-xs rounded-3xl border border-ouro/30 bg-creme p-6 text-terra shadow-xl shadow-black/30 sm:-mr-6">
+              <Quote size={24} className="text-ouro" aria-hidden="true" />
+              <blockquote className="mt-2 font-serif text-lg italic leading-snug">
+                Seja bem-vinda, seja bem-vindo. Aqui ninguém chega sozinho: chegamos com nossas mais velhas, com a terra e com as
+                águas que nos trouxeram até agora.
+              </blockquote>
+              <p className="mt-3 text-sm font-semibold tracking-wide text-ouro-escuro">— Mestra Bruna</p>
+            </figcaption>
+          </figure>
+
+          <div>
+            <SectionHeading
+              id="mestra-titulo"
+              tone="dark"
+              align="left"
+              eyebrow="Manifesto da Mestra Bruna"
+              title={<>Do terreiro para a comunidade. Da ancestralidade para o futuro.</>}
+            />
+            <div className="mt-10 space-y-6 font-serif text-xl leading-relaxed text-areia/90 sm:text-2xl">
+              <p>
+                Eu aprendi com as minhas mais velhas que terreiro é casa. Casa de quem tem fome, de quem tem dor, de quem precisa ser
+                lembrado de que tem valor. O Instituto Luz das Águas nasce dessa certeza: o que a gente vive dentro do templo — o
+                acolhimento, a partilha, o respeito à natureza — pode e deve transbordar para a rua, para o bairro, para a cidade.
+              </p>
+              <p>
+                Por muito tempo nos ensinaram a esconder nossa fé. Por muito tempo fomos chamados de atraso, de perigo, de coisa
+                ruim. Hoje eu digo, com a serenidade de quem conhece a própria raiz:{" "}
+                <em className="text-ouro-claro">não vamos mais nos esconder.</em> Vamos ocupar a cultura, a educação e a política
+                com a sabedoria que herdamos — e vamos fazer isso de mãos dadas.
+              </p>
+            </div>
+            <p className="mt-10 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.2em] text-ouro-claro">
+              <span className="h-px w-10 bg-ouro-claro/70" aria-hidden="true" />
+              Mestra Bruna, Templo Luz das Águas
             </p>
           </div>
-          <p className="mt-10 flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.2em] text-ouro-claro">
-            <span className="h-px w-10 bg-ouro-claro/70" aria-hidden="true" />
-            Mestra Bruna, Templo Luz das Águas
-          </p>
         </div>
       </div>
 

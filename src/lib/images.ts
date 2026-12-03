@@ -4,12 +4,14 @@ import foto01 from "../../public/images/foto-01.jpg";
 import foto02 from "../../public/images/foto-02.jpg";
 import fotoBruna from "../../public/images/foto-bruna.jpg";
 import fotoProvaLancamento from "../../public/images/foto-prova-lancamento.jpg";
+import logo from "../../public/images/logo-instituto-luz-das-aguas.jpg";
 import institutoCapa from "../../public/images/instituto-luz-das-aguas.jpg";
 import institutoJuntos from "../../public/images/instituto-luz-das-aguas-00.jpg";
 import pilares from "../../public/images/pilares.jpg";
 import proposito from "../../public/images/proposito.jpg";
 
 export const images = {
+  logo,
   fotoBruna,
   fotoProvaLancamento,
   foto01,
