@@ -1,5 +1,5 @@
 import { MapPin } from "lucide-react";
-import { SITE } from "@/lib/site";
+import { SITE, whatsappLink } from "@/lib/site";
 import { InstagramIcon, SolDasAguas, WhatsAppIcon } from "./icons";
 
 export function Footer() {
@@ -45,7 +45,7 @@ export function Footer() {
           </address>
 
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-ouro-claro">Acompanhe e fale com a gente</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-ouro-claro">Acompanhe e fale conosco</p>
             <ul className="mt-4 space-y-3">
               <li>
                 <a href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-areia/90 hover:text-creme">
@@ -54,7 +54,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={`https://wa.me/${SITE.whatsappNumber}`}
+                  href={whatsappLink("Olá! Conheci o Instituto Luz das Águas pelo site e gostaria de saber mais sobre o trabalho de vocês.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-areia/90 hover:text-creme"

@@ -67,8 +67,8 @@ const fios: Fio[] = [
     subtitle: "O Colo e o Sustento",
     icon: HandHeart,
     text: [
-      "São a base afetiva e material da comunidade. As mães e as tias alimentam, educam e protegem não só os próprios filhos, mas os filhos de todo mundo — porque no terreiro e na periferia, criança é responsabilidade coletiva.",
-      "Muitas vezes sustentam a casa sozinhas, trabalham dupla ou tripla jornada e ainda encontram força para cozinhar para dezenas em dia de festa ou de campanha solidária. Seu trabalho invisível é o que mantém o bairro de pé.",
+      "São a base afetiva e material da comunidade. As mães e as tias alimentam, educam e protegem não só os próprios filhos, mas os filhos de todo mundo — porque, no terreiro e na periferia, criança é responsabilidade coletiva.",
+      "Muitas vezes, sustentam a casa sozinhas, enfrentam dupla ou tripla jornada e ainda encontram força para cozinhar para dezenas em dia de festa ou de campanha solidária. Seu trabalho invisível é o que mantém o bairro de pé.",
     ],
     reflexao:
       "Quem sustenta a comunidade também precisa ser sustentada. Um terreiro comprometido com a ancestralidade cuida de quem cuida e reconhece o trabalho que tantas vezes ninguém vê.",
@@ -79,7 +79,7 @@ const fios: Fio[] = [
     subtitle: "A Rede Viva do Terreiro",
     icon: UsersRound,
     text: [
-      "É a solidariedade horizontal que transforma o bairro em quilombo urbano de apoio mútuo. A vizinha que olha a criança, a amiga que avisa da vaga de emprego, a irmã de fé que aparece com a marmita quando a gente adoece.",
+      "É a solidariedade horizontal que transforma o bairro em quilombo urbano de apoio mútuo. A vizinha que cuida das crianças, a amiga que avisa da vaga de emprego, a irmã de fé que aparece com a marmita quando alguém adoece.",
       "Essa rede de mulheres não aparece nas estatísticas, mas é ela que garante que ninguém fique sem prato, sem abraço e sem notícia. É desse tecido que o Instituto Luz das Águas é feito.",
     ],
     reflexao:
@@ -112,7 +112,7 @@ export function FiosDaMemoria() {
         Fios da Nossa Memória
         <span aria-hidden="true" className="h-px flex-1 bg-ouro/40" />
       </h3>
-      <p className="mt-2 text-terra-media">Toque em cada fio para conhecer as mulheres que tecem a nossa história.</p>
+      <p className="mt-2 text-terra-media">Clique ou toque em cada fio para conhecer as mulheres que tecem a nossa história.</p>
 
       <div
         role="tablist"
@@ -144,7 +144,7 @@ export function FiosDaMemoria() {
             >
               <span
                 className={`inline-flex size-10 items-center justify-center rounded-xl transition-colors ${
-                  selected ? "bg-ouro text-creme" : "bg-areia text-ouro-escuro group-hover:bg-ouro/15"
+                  selected ? "bg-ouro-escuro text-creme" : "bg-areia text-ouro-escuro group-hover:bg-ouro/15"
                 }`}
               >
                 <Icon size={20} aria-hidden="true" />

@@ -10,21 +10,21 @@ const cards = [
     title: "Quero Participar",
     text: "Seja voluntária ou voluntário e ajude na organização e na produção dos nossos eventos culturais e ações solidárias.",
     itens: ["Voluntariado", "Organização", "Produção de eventos culturais"],
-    msg: "Olá! Vim pelo site do Instituto Luz das Águas e quero PARTICIPAR como voluntária(o).",
+    msg: "Olá! Conheci o Instituto Luz das Águas pelo site e gostaria de participar como voluntária ou voluntário. Como posso contribuir?",
   },
   {
     icon: Lightbulb,
     title: "Quero Oferecer",
     text: "Compartilhe seu saber e sua profissão com a comunidade, com respeito à nossa cultura e ao nosso território.",
     itens: ["Oficinas e palestras", "Arte e cultura", "Atendimento profissional: psicologia, saúde, direito", "Serviços"],
-    msg: "Olá! Vim pelo site do Instituto Luz das Águas e quero OFERECER meu trabalho/saber (oficina, atendimento ou serviço).",
+    msg: "Olá! Conheci o Instituto Luz das Águas pelo site e gostaria de oferecer meu trabalho ou meu saber à comunidade (oficina, palestra, atendimento ou serviço). Podemos conversar?",
   },
   {
     icon: HandHelping,
     title: "Quero Apoiar",
     text: "Fortaleça nossas campanhas com doações, divulgação ou parcerias com sua organização, coletivo ou empresa.",
     itens: ["Doações de alimentos e materiais", "Divulgação", "Parcerias institucionais"],
-    msg: "Olá! Vim pelo site do Instituto Luz das Águas e quero APOIAR com doações, divulgação ou parceria.",
+    msg: "Olá! Conheci o Instituto Luz das Águas pelo site e gostaria de apoiar as ações com doações, divulgação ou parceria. Como posso ajudar?",
   },
 ];
 
@@ -85,7 +85,7 @@ export function Colabore() {
           <div>
             <h3 className="font-serif text-3xl font-semibold text-terra">Campanhas solidárias com transparência</h3>
             <p className="mt-3 leading-relaxed text-terra-media">
-              Toda contribuição financeira vai para as ações do Instituto: cestas básicas, atividades para crianças, apoio às
+              Toda contribuição financeira é destinada às ações do Instituto: cestas básicas, atividades para crianças, apoio às
               comunidades parceiras e manutenção dos nossos projetos. A chave PIX é o CNPJ do Instituto Luz das Águas.
             </p>
             <div className="mt-6">
@@ -95,12 +95,12 @@ export function Colabore() {
           </div>
           <div className="rounded-3xl bg-terra p-7 text-creme">
             <WhatsAppIcon size={32} className="text-ouro-claro" />
-            <p className="mt-4 font-serif text-2xl leading-snug">Quer fazer parte do Instituto Luz das Águas? Fale com a gente.</p>
+            <p className="mt-4 font-serif text-2xl leading-snug">Quer fazer parte do Instituto Luz das Águas? Fale conosco.</p>
             <a
-              href={whatsappLink("Olá! Vim pelo site e quero saber mais sobre o Instituto Luz das Águas.")}
+              href={whatsappLink("Olá! Conheci o Instituto Luz das Águas pelo site e gostaria de saber mais sobre o trabalho de vocês.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3.5 font-semibold text-[#0b3d1f] transition-transform hover:scale-[1.02]"
+              className="mt-6 inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#25D366] px-6 py-3.5 font-semibold text-[#0b3d1f] transition-transform hover:scale-[1.02]"
             >
               <WhatsAppIcon size={20} />
               {SITE.whatsappDisplay}
